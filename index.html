@@ -6,22 +6,37 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HOME</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
+
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
 </head>
 
 <body>
 
-                <!-- HOME PAGE -->
     <header>
-        <nav>
-            <img src="#" alt="Logo">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="menu.html">Menu</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="order.html">Order Now</a></li>
-            </ul>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <img src="optimized-photos/TNT-logo-no_background 1.svg" width="50" alt="Logo">
+            <div class="container-fluid">
+                <a class="navbar-brand"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="menu.html">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </ul>
+                </div>
+            </div>
         </nav>
+        
+        <nav>
     </header>
 
     <section class="hero">
@@ -31,8 +46,8 @@
                 We're your go-to destination for a delicious
                 and satisfying fast food experience on wheels!
             </p>
-            <button type="button">VIEW OUR MENU</button>
-            <button type="button">PLACE AN ORDER</button>
+            <button type="button" class="btn btn-outline-warning">View Our Menu</button>
+            <button type="button" class="btn btn-outline-warning">Place An Order</button>
         </div>
     </section>
 
@@ -48,27 +63,27 @@
             <p>
                 Customize. Mix & match. Do your thing.
             </p>
-            <button type="button">LEARN MORE</button>
+            <button type="button" class="btn btn-outline-warning">Learn More</button>
         </div>
-        <div class="#">
-            <img src="#" alt="Loaded fries">
-            <img src="#" alt="Burger">
+        <div class="images">
+            <img src="optimized-photos/fries.webp" alt="Loaded fries">
+            <img src="optimized-photos/cheese-burger.webp" alt="Burger">
         </div>
     </section>
 
     <section class="about">
-        <div>
-            <img src="#" alt="Our food truck">
-        </div>
         <div class="about-content">
             <h2>Who We Are</h2>
+             <div>
+                 <img src="optimized-photos/the-truck-1600.webp" alt="Our food truck">
+            </div>
             <p>
                 We are a locally owned food-truck with two spots, one located in Nepean, and the other located in Cyrville. We offer a large variety of options.  
             </p>
             <p>
                Come check us out! you will be greeted with kindness and scrumptious food. 
             </p>
-            <button type="button">LEARN MORE</button>
+            <button type="button" class="btn btn-outline-warning">Learn More</button>
         </div>
     </section>
 
@@ -112,36 +127,27 @@
     </html>
 
 
+        <footer>
+            <div class="locations">
+                <h3>OUR LOCATIONS</h3>
+                <p>31 Northside Rd, Nepean, ON</p>
+                <p>117 Cyrville Road, Ottawa, ON</p>
+            </div>
 
 
+            <div class="contacts">
+                <h3>CONTACTS</h3>
+                <p>Facebook</p>
+                <p>Instagram</p>
+                <p>E-mail</p>
+            </div>
 
+            <div class="footer-image">
+                <img src="#"
+                alt="Burger illustration">
+            </div>
+        </footer>
 
-    <footer>
-        <div class="locations">
-            <h3>OUR LOCATIONS</h3>
-            <p>
-                31 Northside Rd, Nepean, ON
-                K2H 5Z5
-            </p>
-            <p>
-                117 Cyrville Rd, Ottawa, ON
-                K1J 7S6
-            </p>
-        </div>
-
-        <div class="contacts">
-            <h3>CONTACTS</h3>
-            <p>Facebook</p>
-            <p>Instagram</p>
-            <p>E-mail</p>
-        </div>
-
-        <div class="footer-image">
-            <img src="#"
-            alt="Burger illustration">
-        </div>
-
-    </footer>
 
 </body>
 
