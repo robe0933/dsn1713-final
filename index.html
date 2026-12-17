@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 
@@ -20,166 +20,175 @@
 
 <body>
 
-<header>
-    <nav class="navbar navbar-expand-lg bg-dark p-2 fixed-top border-bottom border-primary">
-        <div class="container-fluid">
+    <header>
+        <nav class="navbar navbar-expand-lg bg-dark p-2 fixed-top border-bottom border-primary">
+            <div class="container-fluid">
 
-            <a href="index.html">
-                <img src="optimized-photos/tnt-logo-no_background.svg"
-                    width="70" class="p-1" alt="T&T Logo">
-            </a>
+                <a href="index.html">
+                    <img src="optimized-photos/tnt-logo-no_background.svg"
+                        width="70" class="p-1" alt="T&T Logo">
+                </a>
 
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarNav">
-                <img src="/optimized-photos/hamburger-menu.svg" alt="Hamburger Menu Vector" width="35">
-            </button>
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
 
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto align-items-end gap-2 pt-3 pt-lg-0">
-                    <li class="nav-item">
-                        <a class="btn btn-outline-secondary btn-sm rounded-pill" href="index.html">Home</a>
-                    </li>
+                    <img src="optimized-photos/hamburger-menu.svg"
+                        alt="Hamburger Menu"
+                        width="35">
+                </button>
 
-                    <li class="nav-item">
-                        <a class="btn btn-outline-secondary btn-sm rounded-pill" href="menu.html">Menu</a>
-                    </li>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-end gap-2 pt-3 pt-lg-0">
 
-                    <li class="nav-item">
-                        <a class="btn btn-outline-secondary btn-sm rounded-pill" href="about.html">About</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-</header>
+                        <li class="nav-item">
+                            <a class="btn btn-outline-secondary btn-sm rounded-pill" href="index.html">Home</a>
+                        </li>
 
+                        <li class="nav-item">
+                            <a class="btn btn-outline-secondary btn-sm rounded-pill" href="menu.html">Menu</a>
+                        </li>
 
+                        <li class="nav-item">
+                            <a class="btn btn-outline-secondary btn-sm rounded-pill" href="about.html">About</a>
+                        </li>
 
-
-
-
-
-<section class="hero text-center text-white py-5 px-4 mt-5 position-relative overflow-hidden">
-    <picture>
-        <img
-            srcset="
-                optimized-photos/the-truck-800.webp 800w,
-                optimized-photos/the-truck-1600.webp 1600w,
-                optimized-photos/the-truck-2400.webp 2400w
-            "
-            sizes="100vw"
-            src="optimized-photos/the-truck-1600.webp"
-            class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover"
-            alt="Picture of T&T food truck"
-            style="z-index: 0;"
-        >
-    </picture>
-
-    <div class="position-absolute top-0 start-0 w-100 h-100"
-        style="background: rgba(0,0,0,0.4); z-index: 1;">
-    </div>
-
-    <div class="container pt-5 position-relative" style="z-index: 2;">
-        <div class="hero-content d-flex flex-column justify-content-center mx-auto animate__animated animate__flipInX"
-            style="min-height: 400px; max-width: 850px;">
-
-            <h1 class="lh-base text-secondary mb-3">
-                We let our food do the talking. Take a bite.
-            </h1>
-
-            <p class="text-white mb-4">
-                We're your go-to destination for a delicious
-                and satisfying fast food experience on wheels!
-            </p>
-
-            <div>
-                <a href="menu.html" class="btn btn-primary">Our Menu</a>
-                <button type="button" class="btn btn-primary">Place Order</button>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section class="featured bg-dark py-5">
-    <div class="container">
-        <div class="row align-items-center g-5 text-white">
-            <div class="col-12 col-md-7 order-1 order-md-2">
-
-                <div class="ratio ratio-4x3">
-                    <img
-                        srcset="
-                            optimized-photos/poutine-800.webp 800w,
-                            optimized-photos/poutine-1600.webp 1600w,
-                            optimized-photos/poutine-2400.webp 2400w
-                        "
-                        sizes="
-                            (max-width: 767px) 100vw,
-                            58vw
-                        "
-                        src="optimized-photos/poutine-1600.webp"
-                        class="w-100 h-100 rounded-5 object-fit-cover"
-                        alt="Photo of poutine">
+                    </ul>
                 </div>
             </div>
+        </nav>
+    </header>
 
-            <div class="col-12 col-md-5 order-2 order-md-1">
-                <h2 class="text-primary animate__animated animate__rubberBand">Feeling Hungry?</h2>
 
-                <p>
-                    You can find a wide variety of tasty food.
-                    From our fresh, crispy fries and delicious
-                    toppings to our award-winning smash
-                    burgers.
+    <section class="hero text-center text-white py-5 px-4 mt-5 position-relative overflow-hidden">
+
+        <picture>
+            <img
+                srcset="
+                    optimized-photos/the-truck-800.webp 800w,
+                    optimized-photos/the-truck-1600.webp 1600w,
+                    optimized-photos/the-truck-2400.webp 2400w
+                "
+                sizes="100vw"
+                src="optimized-photos/the-truck-1600.webp"
+                class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover"
+                alt="Picture of T&T food truck"
+                style="z-index: 0;">
+        </picture>
+
+        <div class="position-absolute top-0 start-0 w-100 h-100"
+            style="background: rgba(0,0,0,0.4); z-index: 1;">
+        </div>
+
+        <div class="container pt-5 position-relative" style="z-index: 2;">
+            <div class="hero-content d-flex flex-column justify-content-center mx-auto animate__animated animate__flipInX"
+                style="min-height: 400px; max-width: 850px;">
+
+                <h1 class="lh-base text-secondary mb-3">
+                    We let our food do the talking. Take a bite.
+                </h1>
+
+                <p class="text-white mb-4">
+                    We're your go-to destination for a delicious
+                    and satisfying fast food experience on wheels!
                 </p>
 
-                <p>Customize. Mix & match. Do your thing.</p>
-
-                <a href="menu.html" class="btn btn-primary">Our Menu</a>
-            </div>
-        </div>
-    </div>
-</section>
-
-
-   
-<section class="about bg-dark py-5">
-    <div class="container">
-        <div class="row align-items-center g-5">
-            <div class="col-12 col-md-7">
-                <div class="ratio ratio-4x3">
-                    <img
-                        srcset="
-                            optimized-photos/truck-order-window-800.webp 800w,
-                            optimized-photos/truck-order-window-1600.webp 1600w,
-                            optimized-photos/truck-order-window-2400.webp 2400w
-                        "
-                        sizes="
-                            (max-width: 767px) 100vw,
-                            58vw
-                        "
-                        src="optimized-photos/truck-order-window-1600.webp"
-                        class="w-100 h-100 rounded-5 object-fit-cover"
-                        alt="T&T fries food truck order window">
+                <div>
+                    <a href="menu.html" class="btn btn-primary">Our Menu</a>
+                    <button type="button" class="btn btn-primary">Place Order</button>
                 </div>
             </div>
-            <div class="col-12 col-md-5 text-white">
-                <h2 class="text-primary animate__animated animate__rubberBand">Who We Are</h2>
-                <p>
-                    We are a locally owned food-truck with two spots,
-                    one located in Nepean, and the other located in
-                    Cyrville. We offer a large variety of options.
-                </p>
+        </div>
+    </section>
 
-                <p>
-                    Come check us out! You will be greeted with
-                    kindness and scrumptious food.
-                </p>
 
-                <a href="about.html" class="btn btn-primary">Learn More</a>
+    <section class="featured bg-dark py-5">
+        <div class="container">
+            <div class="row align-items-center g-5 text-white">
+
+                <div class="col-12 col-md-7 order-1 order-md-2">
+                    <div class="ratio ratio-4x3">
+                        <img
+                            srcset="
+                                optimized-photos/poutine-800.webp 800w,
+                                optimized-photos/poutine-1600.webp 1600w,
+                                optimized-photos/poutine-2400.webp 2400w
+                            "
+                            sizes="
+                                (max-width: 767px) 100vw,
+                                58vw
+                            "
+                            src="optimized-photos/poutine-1600.webp"
+                            class="w-100 h-100 rounded-5 object-fit-cover"
+                            alt="Photo of poutine">
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-5 order-2 order-md-1">
+                    <h2 class="text-primary animate__animated animate__rubberBand">Feeling Hungry?</h2>
+
+                    <p>
+                        You can find a wide variety of tasty food.
+                        From our fresh, crispy fries and delicious
+                        toppings to our award-winning smash
+                        burgers.
+                    </p>
+
+                    <p>Customize. Mix & match. Do your thing.</p>
+
+                    <a href="menu.html" class="btn btn-primary">Our Menu</a>
+                </div>
+
             </div>
         </div>
-    </div>
-</section>
+    </section>
+
+
+    <section class="about bg-dark py-5">
+        <div class="container">
+            <div class="row align-items-center g-5">
+
+                <div class="col-12 col-md-7">
+                    <div class="ratio ratio-4x3">
+                        <img
+                            srcset="
+                                optimized-photos/truck-order-window-800.webp 800w,
+                                optimized-photos/truck-order-window-1600.webp 1600w,
+                                optimized-photos/truck-order-window-2400.webp 2400w
+                            "
+                            sizes="
+                                (max-width: 767px) 100vw,
+                                58vw
+                            "
+                            src="optimized-photos/truck-order-window-1600.webp"
+                            class="w-100 h-100 rounded-5 object-fit-cover"
+                            alt="T&T fries food truck order window">
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-5 text-white">
+                    <h2 class="text-primary animate__animated animate__rubberBand">Who We Are</h2>
+
+                    <p>
+                        We are a locally owned food-truck with two spots,
+                        one located in Nepean, and the other located in
+                        Cyrville. We offer a large variety of options.
+                    </p>
+
+                    <p>
+                        Come check us out! You will be greeted with
+                        kindness and scrumptious food.
+                    </p>
+
+                    <a href="about.html" class="btn btn-primary">Learn More</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
 
 
     <footer class="bg-dark text-white py-5 text-center border-top border-primary">
@@ -194,14 +203,18 @@
 
                 <div class="col-12 col-md-6 py-3">
                     <h3 class="text-secondary m-4">COME SAY HI!</h3>
+
                     <a href="https://www.facebook.com/" class="btn btn-outline-secondary btn-sm rounded-pill m-1">Facebook ↗</a>
+
                     <a href="https://www.instagram.com/" class="btn btn-outline-secondary btn-sm rounded-pill m-1">Instagram ↗</a>
+
                     <a href="mailto:robe0933@algonquinlive.com" class="btn btn-outline-secondary btn-sm rounded-pill m-1">E-mail ↗</a>
                 </div>
 
             </div>
         </div>
     </footer>
+
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
