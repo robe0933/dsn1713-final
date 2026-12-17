@@ -6,9 +6,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MENU</title>
+
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
     <link rel="stylesheet" href="css/style.css">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Boldonse&display=swap" rel="stylesheet">
@@ -16,22 +18,26 @@
 
 <body>
 
+   
     <header>
         <nav class="navbar navbar-expand-lg bg-dark p-2 fixed-top border-bottom border-primary">
             <div class="container-fluid">
+
                 <img src="optimized-photos/TNT-logo-no_background 1.svg"
                     width="70" class="p-1" alt="Logo">
 
-                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
                     data-bs-target="#navbarNav">
                     <img src="/optimized-photos/hamburger-menu.svg" alt="Menu" width="35">
-                    </button>
+                </button>
 
                 <div class="collapse navbar-collapse" id="navbarNav">
                     <ul class="navbar-nav ms-auto align-items-end gap-2 pt-3 pt-lg-0">
+
                         <li class="nav-item">
                             <a class="btn btn-outline-secondary btn-sm rounded-pill" href="index.html">Home</a>
                         </li>
+
                         <li class="nav-item">
                             <a class="btn btn-outline-secondary btn-sm rounded-pill" href="menu.html">Menu</a>
                         </li>
@@ -48,29 +54,199 @@
 
 
    
-  <section class="menu-intro bg-dark text-center text-white py-5 px-4 mt-5 position-relative overflow-hidden">
 
-        <img src="/optimized-photos/fri-guy.svg"
-            class="position-absolute top-50 end-0 translate-middle-y p-4"
-            alt="Fries character"
-            style="width: clamp(180px, 25vw, 300px);">
 
-    <div class="container pt-5 pb-5 position-relative menu-content">
-        <div class="menu-heading animate__animated animate__flipInX">
+<section class="menu-intro text-center text-white py-5 px-4 mt-5 position-relative overflow-hidden"
+    style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('../optimized-photos/the-truck-2400.webp'); background-size: cover; background-position: center;">
 
-            <h1 class="text-secondary lh-base">The Menu</h1>
+    <div class="container pt-5 position-relative">
 
-            <p>Check out our signature items</p>
+        <div class="hero-content d-flex flex-column justify-content-center mx-auto animate__animated animate__flipInX"
+            style="min-height: 400px; max-width: 850px;">
 
-            <input type="text" class="form-control mx-auto mb-4"
-                style="max-width: 400px;"
-                placeholder="Search Menu Here">
+            <div class="menu-heading">
 
-            <div class="menu-categories d-flex flex-wrap justify-content-center gap-3">
-                <a href="#burgers" class="btn btn-outline-secondary btn-sm rounded-pill">Burgers</a>
-                <a href="#fries" class="btn btn-outline-secondary btn-sm rounded-pill">Fries</a>
-                <a href="#hot-dogs" class="btn btn-outline-secondary btn-sm rounded-pill">Hot Dogs</a>
-                <a href="#poutine" class="btn btn-outline-secondary btn-sm rounded-pill">Poutines</a>
+                <h1 class="text-primary lh-base mb-3">THE MENU</h1>
+
+                <p class="mb-4">Check out our signature items</p>
+
+                <input type="text" class="form-control mx-auto mb-4"
+                    style="max-width: 400px;"
+                    placeholder="Search Menu Here">
+
+                <div class="menu-categories d-flex flex-wrap justify-content-center gap-3">
+                    <a href="#burgers" class="btn btn-outline-primary btn-sm rounded-pill">Burgers</a>
+                    <a href="#fries" class="btn btn-outline-primary btn-sm rounded-pill">Fries</a>
+                    <a href="#hot-dogs" class="btn btn-outline-primary btn-sm rounded-pill">Hot Dogs</a>
+                    <a href="#poutine" class="btn btn-outline-primary btn-sm rounded-pill">Poutines</a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+   
+   
+<section id="burgers" class="menu-items bg-dark py-5">
+    <div class="container">
+
+        <h2 class="text-primary text-start mb-5 animate__animated animate__rubberBand">
+            Burgers
+        </h2>
+
+        <div class="row g-4">
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="menu-card bg-body-secondary rounded-5 p-3 h-100 d-flex flex-column">
+
+                    <img src="/optimized-photos/double-patty-burger.webp"
+                        class="img-fluid w-100 rounded-5 mb-3 object-fit-cover"
+                        style="height: 250px;"
+                        alt="T&T Smashburger">
+
+                    <h3 class="text-primary">T&T Smashburger</h3>
+
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur
+                        adipiscing elit, sed do eiusmod tempor
+                        incididunt ut labore et dolore magna aliqua.
+                        Ut enim ad minim veniam, quis nostrud
+                        exercitation ullamco laboris nisi ut aliquip ex
+                        ea commodo.
+                    </p>
+
+                    <button type="button" class="btn btn-primary mt-auto">ORDER NOW</button>
+
+                </div>
+            </div>
+
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="menu-card bg-body-secondary rounded-5 p-3 h-100 d-flex flex-column">
+
+                    <img src="/optimized-photos/cheese-chicken-burger.webp"
+                        class="img-fluid w-100 rounded-5 mb-3 object-fit-cover"
+                        style="height: 250px;"
+                        alt="Chicken Burger">
+
+                    <h3 class="text-primary">Chicken Burger</h3>
+
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur
+                        adipiscing elit, sed do eiusmod tempor
+                        incididunt ut labore et dolore magna aliqua.
+                        Ut enim ad minim veniam, quis nostrud
+                        exercitation ullamco laboris nisi ut aliquip ex
+                        ea commodo.
+                    </p>
+
+                    <button type="button" class="btn btn-primary mt-auto">ORDER NOW</button>
+
+                </div>
+            </div>
+
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="menu-card bg-body-secondary rounded-5 p-3 h-100 d-flex flex-column">
+
+                    <img src="/optimized-photos/cheese-burger.webp"
+                        class="img-fluid w-100 rounded-5 mb-3 object-fit-cover"
+                        style="height: 250px;"
+                        alt="Bacon Cheeseburger">
+
+                    <h3 class="text-primary">Bacon Cheeseburger</h3>
+
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur
+                        adipiscing elit, sed do eiusmod tempor
+                        incididunt ut labore et dolore magna aliqua.
+                        Ut enim ad minim veniam, quis nostrud
+                        exercitation ullamco laboris nisi ut aliquip ex
+                        ea commodo.
+                    </p>
+
+                    <button type="button" class="btn btn-primary mt-auto">ORDER NOW</button>
+
+                </div>
+            </div>
+
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="menu-card bg-body-secondary rounded-5 p-3 h-100 d-flex flex-column">
+
+                    <img src="optimized-photos/hamburger-vector.svg"
+                        class="img-fluid w-100 rounded-5 mb-3 object-fit-cover"
+                        style="height: 250px;"
+                        alt="Chili Burger">
+
+                    <h3 class="text-primary">Chili Burger</h3>
+
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur
+                        adipiscing elit, sed do eiusmod tempor
+                        incididunt ut labore et dolore magna aliqua.
+                        Ut enim ad minim veniam, quis nostrud
+                        exercitation ullamco laboris nisi ut aliquip ex
+                        ea commodo.
+                    </p>
+
+                    <button type="button" class="btn btn-primary mt-auto">ORDER NOW</button>
+
+                </div>
+            </div>
+
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="menu-card bg-body-secondary rounded-5 p-3 h-100 d-flex flex-column">
+
+                    <img src="optimized-photos/chicken-burger.webp"
+                        class="img-fluid w-100 rounded-5 mb-3 object-fit-cover"
+                        style="height: 250px;"
+                        alt="Nashville Chicken">
+
+                    <h3 class="text-primary">Nashville Chicken</h3>
+
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur
+                        adipiscing elit, sed do eiusmod tempor
+                        incididunt ut labore et dolore magna aliqua.
+                        Ut enim ad minim veniam, quis nostrud
+                        exercitation ullamco laboris nisi ut aliquip ex
+                        ea commodo.
+                    </p>
+
+                    <button type="button" class="btn btn-primary mt-auto">ORDER NOW</button>
+
+                </div>
+            </div>
+
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="menu-card bg-body-secondary rounded-5 p-3 h-100 d-flex flex-column">
+
+                    <img src="/optimized-photos/three-patty-burger.webp"
+                        class="img-fluid w-100 rounded-5 mb-3 object-fit-cover"
+                        style="height: 250px;"
+                        alt="T&T Triple Smash">
+
+                    <h3 class="text-primary">T&T Triple Smash</h3>
+
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur
+                        adipiscing elit, sed do eiusmod tempor
+                        incididunt ut labore et dolore magna aliqua.
+                        Ut enim ad minim veniam, quis nostrud
+                        exercitation ullamco laboris nisi ut aliquip ex
+                        ea commodo.
+                    </p>
+
+                    <button type="button" class="btn btn-primary mt-auto">ORDER NOW</button>
+
+                </div>
             </div>
 
         </div>
@@ -79,128 +255,7 @@
 
 
 
-
- 
-    <section id="burgers" class="menu-items bg-dark py-5">
-        <div class="container">
-            <h2 class="text-primary text-start mb-5 animate__animated animate__rubberBand">
-                Burgers
-            </h2>
-            <div class="row g-4">
-                <div class="col-12 col-md-6 col-lg-4">
-                    <div class="menu-card bg-body-secondary rounded-5 p-3 h-100">
-                        <img src="/optimized-photos/double-patty-burger.webp" class="img-fluid w-100 rounded-5 mb-3"
-                            alt="T&T Smashburger">
-                        <h3 class="text-primary">T&T Smashburger</h3>
-
-                        <p>
-                            Lorem ipsum dolor sit amet, consectetur
-                            adipiscing elit, sed do eiusmod tempor
-                            incididunt ut labore et dolore magna aliqua.
-                            Ut enim ad minim veniam, quis nostrud
-                            exercitation ullamco laboris nisi ut aliquip ex
-                            ea commodo.
-                        </p>
-
-                        <button type="button" class="btn btn-primary">ORDER NOW</button>
-                    </div>
-                </div>
-
-
-                <div class="col-12 col-md-6 col-lg-4">
-                    <div class="menu-card bg-body-secondary rounded-5 p-3 h-100">
-                        <img src="/optimized-photos/chicken-burger.webp" class="img-fluid w-100 rounded-5 mb-3"
-                            alt="Chicken Burger">
-                        <h3 class="text-primary">Chicken Burger</h3>
-
-                        <p>
-                            Lorem ipsum dolor sit amet, consectetur
-                            adipiscing elit, sed do eiusmod tempor
-                            incididunt ut labore et dolore magna aliqua.
-                            Ut enim ad minim veniam, quis nostrud
-                            exercitation ullamco laboris nisi ut aliquip ex
-                            ea commodo.
-                        </p>
-
-                        <button type="button" class="btn btn-primary">ORDER NOW</button>
-                    </div>
-                </div>
-
-                <div class="col-12 col-md-6 col-lg-4">
-                    <div class="menu-card bg-body-secondary rounded-5 p-3 h-100">
-                        <img src="/optimized-photos/" class="img-fluid w-100 rounded-5 mb-3"
-                            alt="Bacon Cheeseburger">
-
-                        <h3 class="text-primary">Bacon Cheeseburger</h3>
-                        <p>
-                            Lorem ipsum dolor sit amet, consectetur
-                            adipiscing elit, sed do eiusmod tempor
-                            incididunt ut labore et dolore magna aliqua.
-                            Ut enim ad minim veniam, quis nostrud
-                            exercitation ullamco laboris nisi ut aliquip ex
-                            ea commodo.
-                        </p>
-                        <button type="button" class="btn btn-primary">ORDER NOW</button>
-                    </div>
-                </div>
-
-                <div class="col-12 col-md-6 col-lg-4">
-                    <div class="menu-card bg-body-secondary rounded-5 p-3 h-100">
-                        <img src="#" class="img-fluid w-100 rounded-5 mb-3"
-                            alt="Chili Burger">
-
-                        <h3 class="text-primary">Chili Burger</h3>
-                        <p>
-                            Lorem ipsum dolor sit amet, consectetur
-                            adipiscing elit, sed do eiusmod tempor
-                            incididunt ut labore et dolore magna aliqua.
-                            Ut enim ad minim veniam, quis nostrud
-                            exercitation ullamco laboris nisi ut aliquip ex
-                            ea commodo.
-                        </p>
-                        <button type="button" class="btn btn-primary">ORDER NOW</button>
-                    </div>
-                </div>
-                <div class="col-12 col-md-6 col-lg-4">
-                    <div class="menu-card bg-body-secondary rounded-5 p-3 h-100">
-                        <img src="#" class="img-fluid w-100 rounded-5 mb-3"
-                            alt="Nashville Chicken">
-                        <h3 class="text-primary">Nashville Chicken</h3>
-                        <p>
-                            Lorem ipsum dolor sit amet, consectetur
-                            adipiscing elit, sed do eiusmod tempor
-                            incididunt ut labore et dolore magna aliqua.
-                            Ut enim ad minim veniam, quis nostrud
-                            exercitation ullamco laboris nisi ut aliquip ex
-                            ea commodo.
-                        </p>
-                        <button type="button" class="btn btn-primary">ORDER NOW</button>
-                    </div>
-                </div>
-
-
-                <div class="col-12 col-md-6 col-lg-4">
-                    <div class="menu-card bg-body-secondary rounded-5 p-3 h-100">
-                        <img src="#" class="img-fluid w-100 rounded-5 mb-3"
-                            alt="T&T Triple Smash">
-
-                        <h3 class="text-primary">T&T Triple Smash</h3>
-                        <p>
-                            Lorem ipsum dolor sit amet, consectetur
-                            adipiscing elit, sed do eiusmod tempor
-                            incididunt ut labore et dolore magna aliqua.
-                            Ut enim ad minim veniam, quis nostrud
-                            exercitation ullamco laboris nisi ut aliquip ex
-                            ea commodo.
-                        </p>
-                        <button type="button" class="btn btn-primary">ORDER NOW</button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
+  
     <footer class="bg-dark text-white py-5 text-center border-top border-primary">
         <div class="container">
             <div class="row">
@@ -208,19 +263,27 @@
                     <h3 class="text-secondary m-4">OUR LOCATIONS</h3>
                     <p>31 Northside Rd, Nepean, ON</p>
                     <p>117 Cyrville Road, Ottawa, ON</p>
+
                 </div>
+
                 <div class="col-12 col-md-6 py-3">
                     <h3 class="text-secondary m-4">COME SAY HI!</h3>
+
                     <a href="https://www.facebook.com/"
                         class="btn btn-outline-secondary btn-sm rounded-pill m-1">Facebook ↗</a>
+
                     <a href="https://www.instagram.com/"
                         class="btn btn-outline-secondary btn-sm rounded-pill m-1">Instagram ↗</a>
+
                     <a href="mailto:robe0933@algonquinlive.com"
                         class="btn btn-outline-secondary btn-sm rounded-pill m-1">E-mail ↗</a>
                 </div>
             </div>
         </div>
     </footer>
+
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 </html>

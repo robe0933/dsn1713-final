@@ -67,6 +67,7 @@ h1, h2, h3 {
 }
 
 /* buttons */
+
 .btn-primary {
     --bs-btn-bg: var(--bs-primary);
     --bs-btn-border-color: var(--bs-primary);
@@ -91,11 +92,20 @@ h1, h2, h3 {
     --bs-btn-hover-border-color: #cb8239;
 }
 
+.btn-outline-primary {
+    --bs-btn-color: var(--bs-primary);
+    --bs-btn-border-color: var(--bs-primary);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--bs-primary);
+    --bs-btn-hover-border-color: var(--bs-primary);
+}
+
+
 body {
     background-color: var(--bs-secondary);
 }
 
-/* hero*/
+/* home hero*/
 .hero {
     background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
     url("../optimized-photos/the-truck-2400.webp");
