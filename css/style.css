@@ -1,2 +1,89 @@
-section, footer {padding:96px 48px;}
-.navbar {padding:96px 48px!important;}
+
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    margin: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+section {
+    padding: 4rem 5%;
+}
+
+h1, h2, h3 {
+    font-family: 'Boldonse', sans-serif;
+
+}
+
+
+
+
+/* colours */
+:root {
+    --bs-primary: #a21a1a;
+    --bs-primary-rgb: 162, 26, 26;
+
+    --bs-secondary: #cb8239;
+    --bs-secondary-rgb: 203, 130, 57;
+
+    --bs-dark: #000000;
+    --bs-dark-rgb: 0, 0, 0;
+}
+
+/* buttons */
+.btn-primary {
+    --bs-btn-bg: var(--bs-primary);
+    --bs-btn-border-color: var(--bs-primary);
+    --bs-btn-hover-bg: #801414;
+    --bs-btn-hover-border-color: #801414;
+}
+
+.btn-secondary {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: #cb8239;
+    --bs-btn-border-color: #cb8239;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #a66a2e;
+    --bs-btn-hover-border-color: #a66a2e;
+}
+
+.btn-outline-secondary {
+    --bs-btn-color: #cb8239;
+    --bs-btn-border-color: #cb8239;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #cb8239;
+    --bs-btn-hover-border-color: #cb8239;
+}
+
+body {
+    background-color: var(--bs-secondary);
+}
+
+/* hero*/
+.hero {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url("../optimized-photos/the-truck-2400.webp");
+    background-size: cover;
+    background-position: center;
+}
+
+
+.hero-content {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 30px;
+    max-width: 700px;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+
+
+

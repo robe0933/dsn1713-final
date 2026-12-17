@@ -6,147 +6,136 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HOME</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
     <link rel="stylesheet" href="css/style.css">
 
-     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Boldonse&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <header>
-        <nav class="navbar navbar-expand-lg bg-body-tertiary">
-            <img src="optimized-photos/TNT-logo-no_background 1.svg" width="50" alt="Logo">
-            <div class="container-fluid">
-                <a class="navbar-brand"></a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav">
-                    <li class="nav-item">
-                    <a class="nav-link active" aria-current="page" href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                    <a class="nav-link" href="menu.html">Menu</a>
-                    </li>
-                    <li class="nav-item">
-                    <a class="nav-link" href="about.html">About</a>
-                </ul>
+        <header>
+            <nav class="navbar navbar-expand-lg bg-dark p-2 fixed-top border-bottom border-primary">
+                <div class="container-fluid">
+                    <img src="optimized-photos/TNT-logo-no_background 1.svg" width="50" alt="Logo">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarNav" aria-controls="navbarNav"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="btn btn-outline-secondary btn-sm rounded-pill mx-1" href="index.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="btn btn-outline-secondary btn-sm rounded-pill mx-1" href="menu.html">Menu</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="btn btn-outline-secondary btn-sm rounded-pill mx-1" href="about.html">About</a>
+                            </li>
+                        </ul>
+                    </div>
                 </div>
-            </div>
-        </nav>
-        
-        <nav>
-    </header>
+            </nav>
+        </header>
 
-    <section class="hero">
-        <div class="hero-content">
-            <h1>We let our food do the talking. Take a bite.</h1>
-            <p>
+
+    <section class="hero py-5 mt-5 text-center">
+        <div class="hero-content pt-5 mt-5">
+            <h1 class="lh-base text-secondary">We let our food do the talking. Take a bite.</h1>
+
+            <p class="text-white">
                 We're your go-to destination for a delicious
                 and satisfying fast food experience on wheels!
             </p>
-            <button type="button" class="btn btn-outline-warning">View Our Menu</button>
-            <button type="button" class="btn btn-outline-warning">Place An Order</button>
+
+            <button type="button" class="btn btn-primary">View Our Menu</button>
+            <button type="button" class="btn btn-primary">Place An Order</button>
         </div>
     </section>
 
-    <section class="featured">
-        <div class="featured-content">
-            <h2>Feeling Hungry?</h2>
-            <p>
-                You can find a wide variety of tasty food.
-                From our fresh, crispy fries and delicious
-                toppings to our award-winning smash
-                burgers.
-            </p>
-            <p>
-                Customize. Mix & match. Do your thing.
-            </p>
-            <button type="button" class="btn btn-outline-warning">Learn More</button>
+   
+   
+<section class="featured bg-dark py-5">
+    <div class="container">
+        <div class="row align-items-center g-5 text-white">
+
+            <div class="col-12 col-md-7 order-1 order-md-2">
+                <img src="optimized-photos/cheese-burger.webp"
+                    class="img-fluid w-100 rounded-5"
+                    alt="Burger">
+            </div>
+
+            <div class="col-12 col-md-5 order-2 order-md-1">
+                <h2 class="text-primary">Feeling Hungry?</h2>
+                <p>
+                    You can find a wide variety of tasty food.
+                    From our fresh, crispy fries and delicious
+                    toppings to our award-winning smash
+                    burgers.
+                </p>
+                <p>Customize. Mix & match. Do your thing.</p>
+                <a href="menu.html" class="btn btn-primary">Learn More</a>
+            </div>
+
         </div>
-        <div class="images">
-            <img src="optimized-photos/fries.webp" alt="Loaded fries">
-            <img src="optimized-photos/cheese-burger.webp" alt="Burger">
+    </div>
+</section>
+
+
+    <section class="about bg-dark py-5">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-12 col-md-7">
+                    <img src="optimized-photos/the-truck-1600.webp"
+                        class="img-fluid w-100 rounded-5"
+                        alt="Our food truck">
+                </div>
+                <div class="col-12 col-md-5 text-white">
+                    <h2 class="text-primary">Who We Are</h2>
+                    <p>
+                        We are a locally owned food-truck with two spots,
+                        one located in Nepean, and the other located in
+                        Cyrville. We offer a large variety of options.
+                    </p>
+                    <p>
+                        Come check us out! You will be greeted with
+                        kindness and scrumptious food.
+                    </p>
+                    <a href="about.html" class="btn btn-primary">Learn More</a>
+                </div>
+            </div>
         </div>
     </section>
 
-    <section class="about">
-        <div class="about-content">
-            <h2>Who We Are</h2>
-             <div>
-                 <img src="optimized-photos/the-truck-1600.webp" alt="Our food truck">
+
+
+
+    <footer class="bg-dark text-white py-5 text-center border-top border-primary">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-12 col-md-6 py-3">
+                    <h3 class="text-secondary m-4">OUR LOCATIONS</h3>
+                    <p>31 Northside Rd, Nepean, ON</p>
+                    <p>117 Cyrville Road, Ottawa, ON</p>
+                </div>
+
+               <div class="col-12 col-md-6 py-3">
+                    <h3 class="text-secondary m-4">COME SAY HI!</h3>
+                    <a href="https://www.facebook.com/" class="btn btn-outline-secondary btn-sm rounded-pill m-1">Facebook ↗</a>
+                    <a href="https://www.instagram.com/" class="btn btn-outline-secondary btn-sm rounded-pill m-1">Instagram ↗</a>
+                    <a href="mailto:robe0933@algonquinlive.com" class="btn btn-outline-secondary btn-sm rounded-pill m-1">E-mail ↗</a>
+                </div>
+
             </div>
-            <p>
-                We are a locally owned food-truck with two spots, one located in Nepean, and the other located in Cyrville. We offer a large variety of options.  
-            </p>
-            <p>
-               Come check us out! you will be greeted with kindness and scrumptious food. 
-            </p>
-            <button type="button" class="btn btn-outline-warning">Learn More</button>
         </div>
-    </section>
-
-
-
-              <!-- FOOTER -->
-        <footer>
-
-            <div class="locations">
-
-                <h3>OUR LOCATIONS</h3>
-
-                <p>31 Northside Rd, Nepean, ON</p>
-                <p>117 Cyrville Road, Ottawa, ON</p>
-
-            </div>
-
-
-            <div class="contacts">
-
-                <h3>CONTACTS</h3>
-
-                <p>Facebook</p>
-                <p>Instagram</p>
-                <p>E-mail</p>
-
-            </div>
-
-
-            <div class="footer-image">
-
-                <img src="images/burger-illustration.png"
-                alt="Burger illustration">
-
-            </div>
-
-        </footer>
-
-    </body>
-
-    </html>
-
-
-        <footer>
-            <div class="locations">
-                <h3>OUR LOCATIONS</h3>
-                <p>31 Northside Rd, Nepean, ON</p>
-                <p>117 Cyrville Road, Ottawa, ON</p>
-            </div>
-
-
-            <div class="contacts">
-                <h3>CONTACTS</h3>
-                <p>Facebook</p>
-                <p>Instagram</p>
-                <p>E-mail</p>
-            </div>
-
-            <div class="footer-image">
-                <img src="#"
-                alt="Burger illustration">
-            </div>
-        </footer>
+    </footer>
 
 
 </body>
